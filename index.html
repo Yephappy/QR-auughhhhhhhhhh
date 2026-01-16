@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>QR Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Generador de QR</h1>
+      <p>Escribe un texto o URL y genera tu código QR.</p>
+    </header>
+
+    <section class="grid">
+      <div class="card">
+        <label for="text">Texto / URL</label>
+        <textarea id="text" placeholder="https://..." rows="4"></textarea>
+
+        <div class="row">
+          <div class="field">
+            <label for="size">Tamaño (px)</label>
+            <input id="size" type="number" min="128" max="2048" value="320" />
+          </div>
+
+          <div class="field">
+            <label for="margin">Margen</label>
+            <input id="margin" type="number" min="0" max="10" value="2" />
+          </div>
+        </div
